@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D Sorting Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="top-header">
+            <h1>Sorting Visualizer</h1>
+            <div class="stats-panel">
+                <div class="stat">
+                    <span class="stat-label">ALGORITHM</span>
+                    <span class="stat-value" id="current-algo">None</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">COMPLEXITY</span>
+                    <span class="stat-value" id="current-complexity">N/A</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">SIZE</span>
+                    <span class="stat-value" id="current-size">40</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div id="visualization-container">
+                <!-- Bars will be generated here -->
+            </div>
+        </main>
+
+        <footer class="controls-panel">
+            <div class="controls-row">
+                <div class="control-group slider-group">
+                    <label for="speed">Animation Speed</label>
+                    <input type="range" id="speed" min="1" max="100" value="56" step="1">
+                    <div class="value-box" id="speed-val">56</div>
+                </div>
+                
+                <div class="control-group slider-group">
+                    <label for="array-size">Array Size</label>
+                    <input type="range" id="array-size" min="10" max="100" value="40" step="1">
+                    <div class="value-box" id="size-val">40</div>
+                </div>
+            </div>
+
+            <div class="controls-row">
+                <div class="control-group">
+                    <label for="algorithm">Method</label>
+                    <select id="algorithm">
+                        <option value="none">None</option>
+                        <option value="bubble">Bubble Sort</option>
+                        <option value="insertion">Insertion Sort</option>
+                        <option value="merge">Merge Sort</option>
+                        <option value="quick">Quick Sort</option>
+                    </select>
+                </div>
+                <button id="generate-btn" class="btn">Generate New Array</button>
+            </div>
+
+            <div class="controls-row">
+                <button id="run-btn" class="btn action-btn">Run Selected Method</button>
+                <button id="pause-btn" class="btn action-btn" disabled>Pause</button>
+                <button id="stop-btn" class="btn action-btn" disabled>Stop</button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
