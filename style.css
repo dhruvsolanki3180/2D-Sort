@@ -229,3 +229,65 @@ select {
     box-shadow: 0 4px 10px rgba(59, 130, 246, 0.4);
     transform: translateY(-1px);
 }
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+    .app-container {
+        width: 95%;
+        padding: 0.5rem;
+    }
+
+    .top-header {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .stats-panel {
+        width: 100%;
+        justify-content: space-around;
+        gap: 0.5rem;
+    }
+
+    .controls-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+
+    .controls-row:first-child {
+        flex-direction: row;
+        gap: 1rem;
+    }
+
+    .slider-group {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.5rem;
+        flex: 1;
+    }
+
+    .control-group {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.5rem;
+    }
+
+    .control-group label {
+        min-width: auto;
+        text-align: center;
+    }
+
+    .value-box {
+        align-self: center;
+    }
+
+    .action-btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+
+    .controls-row:last-child {
+        flex-direction: column;
+    }
+}
